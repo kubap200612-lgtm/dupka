@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "rynekbot",
+	"version": "${version}",
+	"name": "RynekBot",
+	"description": "Obserwator rynku /ah. Zbiera dane o ofertach do pliku. Ta wersja niczego nie kupuje.",
+	"authors": ["CreatorS"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["pl.creators.rynekbot.mc.RynekBot"]
+	},
+	"mixins": ["rynekbot.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

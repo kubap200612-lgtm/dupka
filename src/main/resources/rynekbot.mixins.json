@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "pl.creators.rynekbot.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["HandledScreenAccessor"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
